@@ -31,9 +31,9 @@ class ProductQuestionResource extends Resource
 
     protected static ?string $pluralModelLabel = 'Питання покупців';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Відгуки і питання';
 
-    protected static ?int $navigationSort = 6;
+    protected static ?int $navigationSort = 2;
 
     public static function getNavigationBadge(): ?string
     {

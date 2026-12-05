@@ -29,6 +29,8 @@ class BundleResource extends Resource
 
     protected static string|UnitEnum|null $navigationGroup = 'Каталог';
 
+    protected static ?int $navigationSort = 2;
+
     public static function form(Schema $schema): Schema
     {
         return BundleForm::configure($schema);

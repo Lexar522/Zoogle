@@ -29,9 +29,9 @@ class ProductReviewResource extends Resource
 
     protected static ?string $pluralModelLabel = 'Відгуки';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Відгуки і питання';
 
-    protected static ?int $navigationSort = 5;
+    protected static ?int $navigationSort = 1;
 
     protected static ?string $recordTitleAttribute = 'author_name';
 

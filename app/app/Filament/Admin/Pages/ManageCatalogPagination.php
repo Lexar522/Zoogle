@@ -36,11 +36,11 @@ class ManageCatalogPagination extends Page
 
     protected static ?string $navigationLabel = 'Сторінки каталогу';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedQueueList;
 
-    protected static ?int $navigationSort = 13;
+    protected static ?int $navigationSort = 5;
 
     /**
      * @var array<string, mixed>|null

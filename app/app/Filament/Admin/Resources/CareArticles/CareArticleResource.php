@@ -27,9 +27,9 @@ class CareArticleResource extends Resource
 
     protected static ?string $pluralModelLabel = 'Статті';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Контент і просування';
 
-    protected static ?int $navigationSort = 20;
+    protected static ?int $navigationSort = 1;
 
     protected static ?string $recordTitleAttribute = 'title';
 

@@ -54,11 +54,11 @@ class ManageShopFooter extends Page
 
     protected static ?string $navigationLabel = 'Футер магазину';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBars3BottomLeft;
 
-    protected static ?int $navigationSort = 92;
+    protected static ?int $navigationSort = 7;
 
     /**
      * @var array<string, mixed>|null
@@ -601,7 +601,7 @@ class ManageShopFooter extends Page
                     ->description(function (): string {
                         $path = parse_url(static::getUrl([], false), PHP_URL_PATH) ?: '/admin/footer';
 
-                        return 'Сторінка в адмінці: '.$path.' (або через меню «Налаштування» → «Футер магазину»). Лого у футері таке саме, як у шапці (файл images/zoogle-logo-new.png). Текст і телефон показуються на сайті; інформаційні сторінки з блоку нижче з’являються посиланнями під брендом; додаткові колонки посилань — опційно.';
+                        return 'Сторінка в адмінці: '.$path.' (або через меню «Вигляд сайту» → «Футер магазину»). Лого у футері таке саме, як у шапці (файл images/zoogle-logo-new.png). Текст і телефон показуються на сайті; інформаційні сторінки з блоку нижче з’являються посиланнями під брендом; додаткові колонки посилань — опційно.';
                     })
                     ->schema([
                         TextInput::make('brand.site_title')

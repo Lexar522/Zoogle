@@ -38,11 +38,11 @@ class ManageHomeBenefits extends Page
 
     protected static ?string $navigationLabel = 'Чому обирають нас';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedStar;
 
-    protected static ?int $navigationSort = 93;
+    protected static ?int $navigationSort = 2;
 
     /**
      * @var array<string, mixed>|null

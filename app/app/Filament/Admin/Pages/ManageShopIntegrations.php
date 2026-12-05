@@ -50,11 +50,11 @@ class ManageShopIntegrations extends Page
 
     protected static ?string $navigationLabel = 'Інтеграції';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Система';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedCog6Tooth;
 
-    protected static ?int $navigationSort = 100;
+    protected static ?int $navigationSort = 1;
 
     /**
      * @var array<string, mixed>|null

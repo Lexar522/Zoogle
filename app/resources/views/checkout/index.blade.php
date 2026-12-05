@@ -851,7 +851,7 @@
                                     var msg = (j && j.message) ? String(j.message) : '';
                                     var text = raw || msg || ('HTTP ' + r.status);
                                     if (raw === 'API key incorrect' || /key incorrect/i.test(text)) {
-                                        text = T.js_np_key_invalid || 'Некоректний ключ API Нової Пошти. Відкрийте адмінку → Налаштування → Інтеграції та вставте повний ключ UUID з кабінету Нової Пошти.';
+                                        text = T.js_np_key_invalid || 'Некоректний ключ API Нової Пошти. Відкрийте адмінку → Система → Інтеграції та вставте повний ключ UUID з кабінету Нової Пошти.';
                                     }
                                     throw new Error(text);
                                 }

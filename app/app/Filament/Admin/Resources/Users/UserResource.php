@@ -29,7 +29,7 @@ class UserResource extends Resource
 
     protected static string|UnitEnum|null $navigationGroup = 'Система';
 
-    protected static ?int $navigationSort = 90;
+    protected static ?int $navigationSort = 3;
 
     public static function form(Schema $schema): Schema
     {

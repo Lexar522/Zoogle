@@ -379,7 +379,7 @@ class Order extends Model
     }
 
     /**
-     * Текст адреси самовивозу з адмінки (Налаштування → Інтеграції).
+     * Текст адреси самовивозу з адмінки (Система → Інтеграції).
      */
     public function pickupShopAddressLine(): ?string
     {

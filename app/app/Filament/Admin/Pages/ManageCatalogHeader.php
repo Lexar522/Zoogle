@@ -54,11 +54,11 @@ class ManageCatalogHeader extends Page
 
     protected static ?string $navigationLabel = 'Шапка каталогу';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedViewColumns;
 
-    protected static ?int $navigationSort = 12;
+    protected static ?int $navigationSort = 3;
 
     /**
      * @var array<string, mixed>|null

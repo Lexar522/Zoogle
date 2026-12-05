@@ -38,11 +38,11 @@ class ManageMarketing extends Page
 
     protected static ?string $navigationLabel = 'Маркетинг і соцмережі';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Контент і просування';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedMegaphone;
 
-    protected static ?int $navigationSort = 95;
+    protected static ?int $navigationSort = 2;
 
     /** @var list<string> */
     private const FIELDS = ['ga4_id', 'meta_pixel_id', 'google_site_verification', 'facebook_domain_verification'];

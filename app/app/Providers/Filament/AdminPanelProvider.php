@@ -111,7 +111,7 @@ class AdminPanelProvider extends PanelProvider
                 scopes: ListProducts::class,
             )
             ->spa()
-            ->navigationGroups(['Продажі', 'Каталог', 'Маркетинг', 'Довідники', 'Налаштування', 'Система'])
+            ->navigationGroups(['Продажі', 'Каталог', 'Відгуки і питання', 'Вигляд сайту', 'Контент і просування', 'Віртуальна опіка', 'Система'])
             ->colors([
                 'primary' => Color::hex('#007aff'),
             ])

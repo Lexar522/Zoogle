@@ -56,7 +56,9 @@ class ManageCatalogCategories extends Page
 
     protected static ?string $navigationLabel = 'Категорії';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Довідники';
+    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+
+    protected static ?int $navigationSort = 3;
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedFolder;
 

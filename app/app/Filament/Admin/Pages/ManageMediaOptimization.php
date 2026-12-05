@@ -34,11 +34,11 @@ class ManageMediaOptimization extends Page
 
     protected static ?string $navigationLabel = 'Оптимізація зображень';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Система';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedPhoto;
 
-    protected static ?int $navigationSort = 94;
+    protected static ?int $navigationSort = 2;
 
     /**
      * @var array<string, mixed>|null

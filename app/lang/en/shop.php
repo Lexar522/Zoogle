@@ -197,7 +197,7 @@ return [
     'home_hits_title' => 'Bestsellers',
     'home_hits_lead' => 'Products shoppers choose most often.',
     'home_badge_popular' => 'Popular',
-    'home_hits_empty' => 'No products yet. Add them in Admin: Catalog → Home: hits & recommended.',
+    'home_hits_empty' => 'No products yet. Add them in Admin: Site appearance → Home: hits & recommended.',
     'aria_carousel' => 'carousel',
     'home_carousel_prev' => 'Previous products',
     'home_carousel_next' => 'Next products',
@@ -218,7 +218,7 @@ return [
     'home_rec_title' => 'Recommended',
     'home_rec_lead' => 'Items that complement a purchase or suit most pets.',
     'home_badge_suggested' => 'Suggested',
-    'home_rec_empty' => 'No products yet. Add them in Admin: Catalog → Home: hits & recommended.',
+    'home_rec_empty' => 'No products yet. Add them in Admin: Site appearance → Home: hits & recommended.',
 
     'catalog_page_title' => 'Catalog — ZOOGLE',
     'catalog_meta_description' => 'ZOOGLE catalog: pet products, filters, bundles, current prices and quick checkout.',
@@ -523,7 +523,7 @@ return [
     'js_map_drag_hint' => 'Drag the marker or click the map',
     'js_address_fail' => 'Could not resolve address.',
     'js_address_resolving' => 'Resolving address…',
-    'js_np_key_invalid' => 'Invalid Nova Poshta API key. Open Admin → Settings → Integrations and paste the full UUID key from Nova Poshta.',
+    'js_np_key_invalid' => 'Invalid Nova Poshta API key. Open Admin → System → Integrations and paste the full UUID key from Nova Poshta.',
     'js_select_region' => 'Select a region…',
     'js_regions_load_fail' => 'Could not load regions',
 

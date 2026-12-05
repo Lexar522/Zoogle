@@ -41,11 +41,11 @@ class ManageHomeProductLists extends Page
 
     protected static ?string $navigationLabel = 'Головна: хіти та рекомендовані';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedHome;
 
-    protected static ?int $navigationSort = 15;
+    protected static ?int $navigationSort = 1;
 
     /**
      * @var array<string, mixed>|null

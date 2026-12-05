@@ -41,11 +41,11 @@ class ManageMobileMenu extends Page
 
     protected static ?string $navigationLabel = 'Мобільне меню';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Вигляд сайту';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedBars3;
 
-    protected static ?int $navigationSort = 91;
+    protected static ?int $navigationSort = 6;
 
     private const MAX_ITEMS = 20;
 

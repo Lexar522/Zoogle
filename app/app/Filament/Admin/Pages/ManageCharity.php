@@ -38,11 +38,11 @@ class ManageCharity extends Page
 
     protected static ?string $navigationLabel = 'Благодійність';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Віртуальна опіка';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedHeart;
 
-    protected static ?int $navigationSort = 93;
+    protected static ?int $navigationSort = 4;
 
     /**
      * @var array<string, mixed>|null

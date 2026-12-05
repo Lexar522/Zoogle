@@ -18,7 +18,7 @@ class NovaPoshtaVerifyCommand extends Command
             $this->error('Ключ API не задано ні в адмінці (Інтеграції), ні в .env (NOVA_POSHTA_API_KEY).');
             $this->line('');
             $this->line('Варіанти:');
-            $this->line('  • Адмінка → Налаштування → Інтеграції → зберегти ключ');
+            $this->line('  • Адмінка → Система → Інтеграції → зберегти ключ');
             $this->line('  • Або в .env: NOVA_POSHTA_API_KEY=… потім php artisan config:clear');
             $this->line('');
             $this->line('Ключ у кабінеті НП: https://my.novaposhta.ua/ → Налаштування → Безпека → API 2.0');

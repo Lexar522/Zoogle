@@ -27,7 +27,9 @@ class OptionValueResource extends Resource
 
     protected static ?string $pluralModelLabel = 'Значення опцій';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Довідники';
+    protected static string|UnitEnum|null $navigationGroup = 'Каталог';
+
+    protected static ?int $navigationSort = 5;
 
     protected static bool $shouldRegisterNavigation = false;
 

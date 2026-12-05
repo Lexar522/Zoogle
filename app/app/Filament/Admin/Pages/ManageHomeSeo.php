@@ -37,11 +37,11 @@ class ManageHomeSeo extends Page
 
     protected static ?string $navigationLabel = 'Google і посилання';
 
-    protected static string|UnitEnum|null $navigationGroup = 'Налаштування';
+    protected static string|UnitEnum|null $navigationGroup = 'Контент і просування';
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedMagnifyingGlass;
 
-    protected static ?int $navigationSort = 94;
+    protected static ?int $navigationSort = 3;
 
     /** Рекомендована довжина, щоб Google показав текст без обрізання. */
     private const TITLE_RECOMMENDED = 60;
